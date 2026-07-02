@@ -1,0 +1,36 @@
+# ── Environment & Secrets ──────────────────────────────────────
+.env
+*.key
+*.pem
+*.cert
+
+# ── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# ── Virtual Environment ────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Generated Output (run artifacts) ───────────────────────────
+output/
+!output/.gitkeep
+
+# ── IDE & Editor ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Command Code ───────────────────────────────────────────────
+.commandcode/
